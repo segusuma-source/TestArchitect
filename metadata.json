@@ -1,0 +1,7 @@
+{
+  "name": "rkS assistant",
+  "description": "A specialized tool for Telecom QA Engineers to transform requirements into industry-standard test cases, API scenarios, and automation snippets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

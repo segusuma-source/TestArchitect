@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>rkS assistant - Senior QA Architect</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .markdown-body h1 { @apply text-2xl font-bold mb-4 mt-6; }
+    .markdown-body h2 { @apply text-xl font-semibold mb-3 mt-5 pb-1 border-b; }
+    .markdown-body h3 { @apply text-lg font-medium mb-2 mt-4; }
+    .markdown-body p { @apply mb-4 leading-relaxed; }
+    .markdown-body ul { @apply list-disc pl-6 mb-4; }
+    .markdown-body ol { @apply list-decimal pl-6 mb-4; }
+    .markdown-body table { @apply w-full border-collapse mb-6 overflow-x-auto block; }
+    .markdown-body th { @apply bg-slate-100 border p-2 text-left font-semibold; }
+    .markdown-body td { @apply border p-2 align-top; }
+    .markdown-body code { @apply bg-slate-100 px-1 rounded text-sm font-mono text-purple-700; }
+    .markdown-body pre { @apply bg-slate-900 text-slate-100 p-4 rounded-lg mb-4 overflow-x-auto; }
+    .markdown-body pre code { @apply bg-transparent p-0 text-slate-100; }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai",
+    "xlsx": "https://esm.sh/xlsx@0.18.5"
+  }
+}
+</script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
